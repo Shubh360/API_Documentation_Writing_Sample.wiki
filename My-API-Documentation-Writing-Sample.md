@@ -12,7 +12,7 @@ You also need to register for an account on stripe.com, to able to get full acce
 3. Copy the secret key.
 Stripe API supports following type of Authentication:
 - Bearer token etc..
-Example how it looks like:
+* Example how it looks like:
 "Authorization: Bearer sk_test_51MWcW1SGoOQ5VhAK1pmZdGFluJHqZ6268uEmMgqXQ2xrlr3l8Y45nuWDw5KS12cEmC1lO2GGOaXd6vAXIzQnaZWz00KIzVN40A" 
 
 ## Request and responses of the stripe API.
