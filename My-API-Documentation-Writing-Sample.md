@@ -28,3 +28,27 @@ You can use the balance request to check the balance on credit card
 **GET** operation is only possible for this request, End-point for this operation:
 
  ****https://api.stripe.com/GET/v1/balance****
+## Responses will return standard code
+Response code 200:OK
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
