@@ -19,6 +19,11 @@ Types of request and responses.
 
 ## Functionality
 
-As a developer using the Stripe API you can:1. 
+As a developer using the Stripe API you can: 
 1. Check the balance of credit card
 2. Refund
+### Balance 
+You can use the balance request to check the balance on credit card
+
+**GET** operation is only possible for this request, End-point for this operation:
+ ****https://api.stripe.com/GET/v1/balance****
