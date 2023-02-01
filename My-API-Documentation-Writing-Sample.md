@@ -26,4 +26,5 @@ As a developer using the Stripe API you can:
 You can use the balance request to check the balance on credit card
 
 **GET** operation is only possible for this request, End-point for this operation:
+
  ****https://api.stripe.com/GET/v1/balance****
