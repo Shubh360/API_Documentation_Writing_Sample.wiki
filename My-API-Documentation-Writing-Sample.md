@@ -29,7 +29,8 @@ You can use the balance request to check the balance on credit card
 
  ****https://api.stripe.com/GET/v1/balance****
 ## Responses will return standard code
-Response code 200:OK
+Response code `200:OK`
+
 {
     "object": "balance",
     "available": [
